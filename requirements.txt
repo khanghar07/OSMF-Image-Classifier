@@ -1,0 +1,11 @@
+# For a managed Google Colab runtime, which provides google.colab.
+tensorflow
+numpy
+pandas
+matplotlib
+Pillow
+scikit-learn
+huggingface-hub
+tqdm
+Flask
+Werkzeug

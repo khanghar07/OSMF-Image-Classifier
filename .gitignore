@@ -1,0 +1,28 @@
+# Python and notebook state
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+
+# Local training data, predictions and model files
+ORCHID_OSMF_full/
+Oral_Clinical_3class/
+prepared/
+results/
+runs/
+efficientnetb0_runs/
+*.zip
+*.keras
+*.h5
+*.csv
+interface_models.json
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.tif
+*.tiff
+*.bmp
